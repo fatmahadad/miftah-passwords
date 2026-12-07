@@ -1,0 +1,11 @@
+{
+  "name": "miftah-passwords",
+  "version": "1.0.0",
+  "description": "A desktop password generator that shows how strong the result really is.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
